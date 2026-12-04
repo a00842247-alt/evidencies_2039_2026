@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyMbetIs0Tst23dU/l1BG2ba",
+      "authorship_tag": "ABX9TyOnb8W6Bc6WqJ76kob/Uxa8",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -29,7 +29,7 @@
     {
       "cell_type": "markdown",
       "source": [
-        "## Análisis del comportamiento financiero y hábitos de pago en clientes de tarjetas de crédito"
+        "## Analysis of Financial Behavior and Payment Habits in Credit Card Customers"
       ],
       "metadata": {
         "id": "u2PFkbhAoA7V"
